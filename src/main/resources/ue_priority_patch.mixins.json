@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.jack.uepatch.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "ue_priority_patch.refmap.json",
+  "mixins": [
+    "EnchantmentMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

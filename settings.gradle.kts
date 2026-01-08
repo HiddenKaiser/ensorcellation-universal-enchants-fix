@@ -1,5 +1,8 @@
-plugins {
-    id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
+pluginManagement {
+    repositories {
+        maven("https://maven.minecraftforge.net")
+        gradlePluginPortal()
+        mavenCentral()
+    }
 }
-
-rootProject.name = "examplemod"
+rootProject.name = "ue_priority_patch"

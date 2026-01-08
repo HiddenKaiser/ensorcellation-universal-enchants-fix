@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="ue_priority_patch"
+version="1.0.0"
+displayName="UE Priority Patch"
+description="Forces Universal Enchants allow-rules to override other mods' enchant applicability vetoes."
